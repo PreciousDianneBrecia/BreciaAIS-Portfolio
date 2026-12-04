@@ -185,39 +185,27 @@
       letter-spacing: 0.03em;
     }
 
-    /* Mosaic Tile Portrait Overlay */
-    .mosaic-box {
-      position: relative;
+    /* About Me Logo Container */
+    .about-logo-box {
       width: 100%;
-      max-width: 310px;
-      aspect-ratio: 3 / 4;
+      max-width: 265px;
+      aspect-ratio: 1 / 1;
       margin: 0 auto;
-      overflow: hidden;
-      background-color: var(--maroon-mid);
+      border-radius: 50%;
+      background-color: var(--white);
+      padding: 0.45rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    .mosaic-box img {
+    .about-logo-box img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: center top;
+      object-fit: contain;
+      border-radius: 50%;
       display: block;
-    }
-
-    .mosaic-grid {
-      position: absolute;
-      inset: 0;
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      grid-template-rows: repeat(6, 1fr);
-    }
-
-    .tile-solid {
-      background-color: var(--maroon);
-    }
-
-    .tile-clear {
-      background-color: transparent;
     }
 
     /* ================= MY WORKS SECTION ================= */
@@ -391,6 +379,9 @@
         grid-template-columns: 1fr;
         padding: 2.5rem 1.5rem;
       }
+      .about-logo-box {
+        max-width: 210px;
+      }
       .works-section {
         padding: 2.5rem 1.5rem;
       }
@@ -430,12 +421,12 @@
       </div>
     </section>
 
-    <!-- 2. DEEP MAROON ABOUT ME + PIXEL-GRID PORTRAIT -->
+    <!-- 2. DEEP MAROON ABOUT ME + CICS LOGO -->
     <section class="about-section">
       <div class="about-text">
         <h2>ABOUT ME</h2>
         <p>
-          Hi! My name is Precious Dianne Vidad Brecia, a 3rd-year BS Information Technology student (3BSIT-5) at New Era University. I focus on Information Assurance and Security, defensive web practices, vulnerability testing, and building clean, reliable, and user-centered digital solutions.
+          I am passionate about technology, programming, and finding creative solutions to challenging problems.
         </p>
 
         <div class="skills-label">Skills &amp; Tools</div>
@@ -444,74 +435,62 @@
           <span class="skill-badge">CSS</span>
           <span class="skill-badge">JS</span>
           <span class="skill-badge">PY</span>
-          <span class="skill-badge">BURP</span>
           <span class="skill-badge">DVWA</span>
-          <span class="skill-badge">LINUX</span>
           <span class="skill-badge">GIT</span>
         </div>
       </div>
 
-      <div class="mosaic-box">
-        <img src="./profile-cutout.png" alt="Precious Dianne Vidad Brecia portrait mosaic" />
-        <!-- Pixel-tile mask recreating the geometric square reveal -->
-        <div class="mosaic-grid" aria-hidden="true">
-          <div class="tile-solid"></div><div class="tile-clear"></div><div class="tile-clear"></div><div class="tile-solid"></div><div class="tile-solid"></div>
-          <div class="tile-solid"></div><div class="tile-clear"></div><div class="tile-clear"></div><div class="tile-clear"></div><div class="tile-solid"></div>
-          <div class="tile-clear"></div><div class="tile-clear"></div><div class="tile-clear"></div><div class="tile-clear"></div><div class="tile-solid"></div>
-          <div class="tile-solid"></div><div class="tile-clear"></div><div class="tile-clear"></div><div class="tile-solid"></div><div class="tile-clear"></div>
-          <div class="tile-solid"></div><div class="tile-solid"></div><div class="tile-clear"></div><div class="tile-clear"></div><div class="tile-solid"></div>
-          <div class="tile-solid"></div><div class="tile-solid"></div><div class="tile-solid"></div><div class="tile-clear"></div><div class="tile-solid"></div>
-        </div>
+      <div class="about-logo-box">
+        <img src="./neu-cics-logo.webp" alt="New Era University College of Informatics and Computing Studies Logo" />
       </div>
     </section>
 
     <!-- 3. CREAM MY WORKS COLLAGE GRID -->
     <section class="works-section">
-      <h2>Midterm Project: Personal Knowledge System (PKS) / Notes</h2>
+      <h2>IAS</h2>
 
       <div class="works-grid-top">
         <div class="work-card card-warm">
-          <span class="work-tag">MIDTERM PROJECT</span>
-          <div class="work-title">Midterm Project: Personal Knowledge System (PKS) / Notes</div>
-          <div class="work-desc">Structured Markdown notes, linked study concepts, and organized personal knowledge workflows for coursework and security labs.</div>
+          <span class="work-tag">01</span>
+          <div class="work-title">XSS</div>
+          <div class="work-desc">Cross-Site Scripting concepts, malicious script injection vectors, and proper output encoding defenses.</div>
         </div>
 
         <div class="work-card card-dark">
-          <span class="work-tag">IAS LAB 01</span>
-          <div class="work-title">DVWA Web Vulnerability Audit</div>
-          <div class="work-desc">Reflected XSS, LFI/RFI testing &amp; input sanitization with Burp Suite.</div>
+          <span class="work-tag">02</span>
+          <div class="work-title">Path Traversal</div>
+          <div class="work-desc">Accessing unauthorized files and directories outside the intended web root through manipulated file paths.</div>
         </div>
 
         <div class="work-card card-light">
-          <span class="work-tag">CRYPTO &amp; CTF</span>
-          <div class="work-title">Cipher &amp; Encoding Decoder</div>
-          <div class="work-desc">Hex, Base64, Punycode &amp; classical cryptography lab challenges.</div>
+          <span class="work-tag">03</span>
+          <div class="work-title">Network Traffic Analysis</div>
+          <div class="work-desc">Inspecting packets, protocols, and data flows to detect anomalies, patterns, and network activity.</div>
         </div>
       </div>
 
       <div class="works-grid-bottom">
         <div class="work-card card-light">
-          <span class="work-tag">SYSTEMS</span>
-          <div class="work-title">Parrot OS &amp; VirtualBox Labs</div>
-          <div class="work-desc">Isolated virtual environment setup and Linux security hardening.</div>
+          <span class="work-tag">04</span>
+          <div class="work-title">Principles of Data Networks</div>
+          <div class="work-desc">Core fundamentals of data communication, routing, addressing, and layered network models.</div>
         </div>
 
         <div class="work-card card-dark">
-          <span class="work-tag">MOBILE DEV</span>
-          <div class="work-title">Flutter &amp; React Native Apps</div>
-          <div class="work-desc">Multi-screen mobile interfaces, interactive widgets &amp; navigation flows.</div>
+          <span class="work-tag">05</span>
+          <div class="work-title">Intro CIA Triad Model</div>
+          <div class="work-desc">Foundational security principles covering Confidentiality, Integrity, and Availability.</div>
         </div>
 
         <div class="work-card card-warm">
-          <span class="work-tag">WEB DESIGN</span>
-          <div class="work-title">6-Page Personal Web Resume</div>
-          <div class="work-desc">Responsive pastel &amp; maroon multi-page portfolio layout.</div>
+          <span class="work-tag">06</span>
+          <div class="work-title">SQL Injection</div>
+          <div class="work-desc">Manipulating database queries via untrusted input and preventing exploitation with parameterized queries.</div>
         </div>
       </div>
 
       <div class="more-links">
-        <div><strong>GitHub Profile:</strong> <a href="https://github.com/PreciousDianneBrecia" target="_blank" rel="noopener noreferrer">https://github.com/PreciousDianneBrecia</a></div>
-        <div><strong>Training:</strong> Ctrl+Alt+Defend: How to Be Safe Online (QC Youth Development Office &amp; Habi Education Lab)</div>
+        <div><strong>NEULab:</strong> <a href="https://github.com/PreciousDianneBrecia/NEULab" target="_blank" rel="noopener noreferrer">https://github.com/PreciousDianneBrecia/NEULab</a></div>
       </div>
     </section>
 
@@ -526,7 +505,7 @@
         </li>
         <li>
           <span class="contact-icon">ID</span>
-          <span>New Era University &bull; 3BSIT-5</span>
+          <span>New Era University</span>
         </li>
         <li>
           <span class="contact-icon">@</span>
